@@ -100,5 +100,22 @@
     ],
     "htmlUrl": "html/6. IPA7_PjBL_Wujud_Zat_dan_Model_Partikel.html",
     "epubUrl": "epub/6. IPA7_PjBL_Wujud_Zat_dan_Model_Partikel.epub"
+  },
+  {
+    "id": "ipa7-bab2-sub-b",
+    "title": "Perubahan Wujud Zat",
+    "chapter": "Bab 2 • Subbab B",
+    "project": "Poster Siklus 6 Perubahan Wujud Zat (A3 atau Digital) & Mini-Demo Pengamatan Nyata",
+    "desc": "Menguasai 6 perubahan wujud zat (mencair, membeku, menguap, mengembun, menyublim, mengkristal), peran kalor menyerap vs melepas, serta kurva kalor laten air (Q = m × L dan Q = m × U) berdasarkan Buku IPA Kelas VII Edisi Revisi 2023.",
+    "status": "Aktif",
+    "color": "purple",
+    "features": [
+      "Simulasi",
+      "Audio",
+      "Komik",
+      "Kuis"
+    ],
+    "htmlUrl": "html/7. IPA7_PjBL_Perubahan_Wujud_Zat.html",
+    "epubUrl": "epub/7. IPA7_PjBL_Perubahan_Wujud_Zat.epub"
   }
 ]
