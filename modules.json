@@ -7,8 +7,30 @@
     "desc": "Eksplorasi hakikat ilmu sains dan 6 cabang utamanya (Biologi, Fisika, Kimia, Geologi, Astronomi, Ekologi) berdasarkan buku resmi IPA Kelas VII Edisi Revisi 2023.",
     "status": "Aktif",
     "color": "emerald",
-    "features": ["Simulasi", "Audio", "Komik", "Kuis"],
+    "features": [
+      "Simulasi",
+      "Audio",
+      "Komik",
+      "Kuis"
+    ],
     "htmlUrl": "html/1. IPA7_PjBL_Apa_Itu_Sains.html",
     "epubUrl": "epub/1. IPA7_PjBL_Apa_Itu_Sains.epub"
+  },
+  {
+    "id": "ipa7-bab1-sub-b",
+    "title": "Laboratorium IPA",
+    "chapter": "Bab 1 • Subbab B",
+    "project": "Poster / Infografis 'Panduan Keselamatan & Alat Laboratorium IPA'",
+    "desc": "Mengenal alat-alat utama laboratorium IPA, simbol bahaya bahan kimia, dan aturan keselamatan kerja (APD) berdasarkan buku IPA Kelas VII Edisi Revisi 2023.",
+    "status": "Aktif",
+    "color": "blue",
+    "features": [
+      "Simulasi",
+      "Audio",
+      "Komik",
+      "Kuis"
+    ],
+    "htmlUrl": "html/2. IPA7_PjBL_Laboratorium_IPA.html",
+    "epubUrl": "epub/2. IPA7_PjBL_Laboratorium_IPA.epub"
   }
 ]
