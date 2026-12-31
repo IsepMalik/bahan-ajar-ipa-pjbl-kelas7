@@ -49,5 +49,22 @@
     ],
     "htmlUrl": "html/3. IPA7_PjBL_Merancang_Percobaan.html",
     "epubUrl": "epub/3. IPA7_PjBL_Merancang_Percobaan.epub"
+  },
+  {
+    "id": "ipa7-bab1-sub-d",
+    "title": "Pengukuran",
+    "chapter": "Bab 1 • Subbab D",
+    "project": "Lembar Data Pengukuran & Mini-Infografis 'Si Pengukur Andal'",
+    "desc": "Menguasai besaran pokok dan turunan, satuan baku SI, ketelitian alat ukur, menghindari kesalahan paralaks, serta membaca meniskus cekung berdasarkan buku IPA Kelas VII Edisi Revisi 2023.",
+    "status": "Aktif",
+    "color": "orange",
+    "features": [
+      "Simulasi",
+      "Audio",
+      "Komik",
+      "Kuis"
+    ],
+    "htmlUrl": "html/4. IPA7_PjBL_Pengukuran.html",
+    "epubUrl": "epub/4. IPA7_PjBL_Pengukuran.epub"
   }
 ]
