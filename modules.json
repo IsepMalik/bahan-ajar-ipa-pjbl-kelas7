@@ -83,5 +83,22 @@
     ],
     "htmlUrl": "html/5. IPA7_PjBL_Pelaporan_Hasil_Percobaan.html",
     "epubUrl": "epub/5. IPA7_PjBL_Pelaporan_Hasil_Percobaan.epub"
+  },
+  {
+    "id": "ipa7-bab2-sub-a",
+    "title": "Wujud Zat dan Model Partikel",
+    "chapter": "Bab 2 • Subbab A",
+    "project": "Diorama / Model 3D Partikel Zat (Padat, Cair, Gas) & Poster Infografis Ilmiah (A3 atau Digital)",
+    "desc": "Membandingkan sifat wujud zat padat, cair, dan gas melalui model partikel, menganalisis pengaruh suhu terhadap gerak partikel & difusi, serta menghitung massa jenis zat (ρ = m/V) berdasarkan Buku IPA Kelas VII Edisi Revisi 2023.",
+    "status": "Aktif",
+    "color": "blue",
+    "features": [
+      "Simulasi",
+      "Audio",
+      "Komik",
+      "Kuis"
+    ],
+    "htmlUrl": "html/6. IPA7_PjBL_Wujud_Zat_dan_Model_Partikel.html",
+    "epubUrl": "epub/6. IPA7_PjBL_Wujud_Zat_dan_Model_Partikel.epub"
   }
 ]
