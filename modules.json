@@ -66,5 +66,22 @@
     ],
     "htmlUrl": "html/4. IPA7_PjBL_Pengukuran.html",
     "epubUrl": "epub/4. IPA7_PjBL_Pengukuran.epub"
+  },
+  {
+    "id": "ipa7-bab1-sub-e",
+    "title": "Pelaporan Hasil Percobaan",
+    "chapter": "Bab 1 • Subbab E",
+    "project": "Laporan Mini & Infografis Hasil Percobaan Ilmiah",
+    "desc": "Menyajikan data pengamatan dalam tabel ber-satuan, memilih grafik garis vs batang, meletakkan sumbu X/Y secara baku, serta menulis analisis dan kesimpulan objektif berbasis data (Buku IPA Kelas VII Edisi Revisi 2023).",
+    "status": "Aktif",
+    "color": "emerald",
+    "features": [
+      "Simulasi",
+      "Audio",
+      "Komik",
+      "Kuis"
+    ],
+    "htmlUrl": "html/5. IPA7_PjBL_Pelaporan_Hasil_Percobaan.html",
+    "epubUrl": "epub/5. IPA7_PjBL_Pelaporan_Hasil_Percobaan.epub"
   }
 ]
