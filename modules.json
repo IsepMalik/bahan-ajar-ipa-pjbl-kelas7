@@ -32,5 +32,22 @@
     ],
     "htmlUrl": "html/2. IPA7_PjBL_Laboratorium_IPA.html",
     "epubUrl": "epub/2. IPA7_PjBL_Laboratorium_IPA.epub"
+  },
+  {
+    "id": "ipa7-bab1-sub-c",
+    "title": "Merancang Percobaan",
+    "chapter": "Bab 1 • Subbab C",
+    "project": "Lembar Rancangan Percobaan Ilmiah & Infografis Ringkas",
+    "desc": "Menguasai urutan metode ilmiah, tujuan & hipotesis, serta 3 jenis variabel (bebas, terikat, kontrol) berdasarkan buku IPA Kelas VII Edisi Revisi 2023.",
+    "status": "Aktif",
+    "color": "purple",
+    "features": [
+      "Simulasi",
+      "Audio",
+      "Komik",
+      "Kuis"
+    ],
+    "htmlUrl": "html/3. IPA7_PjBL_Merancang_Percobaan.html",
+    "epubUrl": "epub/3. IPA7_PjBL_Merancang_Percobaan.epub"
   }
 ]
