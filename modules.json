@@ -1,0 +1,14 @@
+[
+  {
+    "id": "ipa7-bab1-sub-a",
+    "title": "Apa Itu Sains?",
+    "chapter": "Bab 1 • Subbab A",
+    "project": "Mini-Poster / Infografis 'Peta Sains di Sekitarku' (A3 atau Digital)",
+    "desc": "Eksplorasi hakikat ilmu sains dan 6 cabang utamanya (Biologi, Fisika, Kimia, Geologi, Astronomi, Ekologi) berdasarkan buku resmi IPA Kelas VII Edisi Revisi 2023.",
+    "status": "Aktif",
+    "color": "emerald",
+    "features": ["Simulasi", "Audio", "Komik", "Kuis"],
+    "htmlUrl": "html/1. IPA7_PjBL_Apa_Itu_Sains.html",
+    "epubUrl": "epub/1. IPA7_PjBL_Apa_Itu_Sains.epub"
+  }
+]
