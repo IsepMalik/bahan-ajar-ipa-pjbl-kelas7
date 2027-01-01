@@ -117,5 +117,22 @@
     ],
     "htmlUrl": "html/7. IPA7_PjBL_Perubahan_Wujud_Zat.html",
     "epubUrl": "epub/7. IPA7_PjBL_Perubahan_Wujud_Zat.epub"
+  },
+  {
+    "id": "ipa7-bab2-sub-c",
+    "title": "Perubahan Fisika dan Kimia",
+    "chapter": "Bab 2 • Subbab C",
+    "project": "Mini-Lab & Poster Infografis 'Detektif Perubahan Zat' (A3 atau Digital)",
+    "desc": "Membedakan perubahan fisika dan perubahan kimia, mengenali 4 ciri reaksi kimia (warna, gas, endapan, suhu), menganalisis reaksi endoterm vs eksoterm, serta proyek PjBL 6 sintaks berdasarkan Buku IPA Kelas VII Edisi Revisi 2023.",
+    "status": "Aktif",
+    "color": "orange",
+    "features": [
+      "Simulasi",
+      "Audio",
+      "Komik",
+      "Kuis"
+    ],
+    "htmlUrl": "html/8. IPA7_PjBL_Perubahan_Fisika_dan_Kimia.html",
+    "epubUrl": "epub/8. IPA7_PjBL_Perubahan_Fisika_dan_Kimia.epub"
   }
 ]
