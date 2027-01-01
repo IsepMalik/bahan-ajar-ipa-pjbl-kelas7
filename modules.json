@@ -338,5 +338,22 @@
     ],
     "htmlUrl": "html/20. IPA7_PjBL_Interaksi_Komponen_Ekosistem.html",
     "epubUrl": "epub/20. IPA7_PjBL_Interaksi_Komponen_Ekosistem.epub"
+  },
+  {
+    "id": "ipa7-bab6-sub-c",
+    "title": "Pengaruh Manusia terhadap Ekosistem",
+    "chapter": "Bab 6 • Subbab C",
+    "project": "Kampanye Aksi Hijau & Rencana 3R Kelas",
+    "desc": "Mempelajari dampak negatif dan positif manusia, bioakumulasi polutan, waktu urai sampah, prinsip 3R (Reduce, Reuse, Recycle), konservasi insitu vs eksitu, serta proyek PjBL 6 sintaks berdasarkan Buku IPA Kelas VII Edisi Revisi 2023.",
+    "status": "Aktif",
+    "color": "emerald",
+    "features": [
+      "Simulasi",
+      "Audio",
+      "Komik",
+      "Kuis"
+    ],
+    "htmlUrl": "html/21. IPA7_PjBL_Pengaruh_Manusia_terhadap_Ekosistem.html",
+    "epubUrl": "epub/21. IPA7_PjBL_Pengaruh_Manusia_terhadap_Ekosistem.epub"
   }
 ]
