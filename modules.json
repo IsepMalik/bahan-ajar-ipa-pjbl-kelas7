@@ -151,5 +151,22 @@
     ],
     "htmlUrl": "html/9. IPA7_PjBL_Kerapatan_Zat.html",
     "epubUrl": "epub/9. IPA7_PjBL_Kerapatan_Zat.epub"
+  },
+  {
+    "id": "ipa7-bab3-sub-a",
+    "title": "Suhu",
+    "chapter": "Bab 3 • Subbab A",
+    "project": "Termometer Botol Sederhana & Tabel Konversi 4 Skala (°C, °R, °F, K)",
+    "desc": "Memahami hakikat suhu, eksperimen 3 baskom, jenis termometer, konversi 4 skala (5:4:9:5), suhu nol mutlak (0 K), serta proyek PjBL 6 sintaks berdasarkan Buku IPA Kelas VII Edisi Revisi 2023.",
+    "status": "Aktif",
+    "color": "blue",
+    "features": [
+      "Simulasi",
+      "Audio",
+      "Komik",
+      "Kuis"
+    ],
+    "htmlUrl": "html/10. IPA7_PjBL_Suhu.html",
+    "epubUrl": "epub/10. IPA7_PjBL_Suhu.epub"
   }
 ]
