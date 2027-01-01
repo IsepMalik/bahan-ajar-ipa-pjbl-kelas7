@@ -253,5 +253,22 @@
     ],
     "htmlUrl": "html/15. IPA7_PjBL_Gaya.html",
     "epubUrl": "epub/15. IPA7_PjBL_Gaya.epub"
+  },
+  {
+    "id": "ipa7-bab5-sub-a",
+    "title": "Makhluk Hidup atau Benda Mati?",
+    "chapter": "Bab 5 • Subbab A",
+    "project": "Kartu Atlas & Tabel Observasi Makhluk Hidup vs Benda Mati (8 Ciri Kehidupan)",
+    "desc": "Memahami 8 ciri makhluk hidup, kasus mengecoh (robot mainan & biji kacang hijau fase dormansi), simulasi mikroskop virtual, serta proyek PjBL 6 sintaks berdasarkan Buku IPA Kelas VII Edisi Revisi 2023.",
+    "status": "Aktif",
+    "color": "orange",
+    "features": [
+      "Simulasi",
+      "Audio",
+      "Komik",
+      "Kuis"
+    ],
+    "htmlUrl": "html/16. IPA7_PjBL_Makhluk_Hidup_atau_Benda_Mati.html",
+    "epubUrl": "epub/16. IPA7_PjBL_Makhluk_Hidup_atau_Benda_Mati.epub"
   }
 ]
