@@ -168,5 +168,22 @@
     ],
     "htmlUrl": "html/10. IPA7_PjBL_Suhu.html",
     "epubUrl": "epub/10. IPA7_PjBL_Suhu.epub"
+  },
+  {
+    "id": "ipa7-bab3-sub-b",
+    "title": "Kalor dan Perpindahannya",
+    "chapter": "Bab 3 • Subbab B",
+    "project": "Termos Mini Ramah Lingkungan & Tabel Uji Penurunan Suhu 15 Menit",
+    "desc": "Menguasai rumus kalor (Q = m × c × ΔT), konduksi, konveksi, radiasi, konduktor vs isolator, cara kerja termos, fenomena angin laut, serta proyek PjBL 6 sintaks berdasarkan Buku IPA Kelas VII Edisi Revisi 2023.",
+    "status": "Aktif",
+    "color": "purple",
+    "features": [
+      "Simulasi",
+      "Audio",
+      "Komik",
+      "Kuis"
+    ],
+    "htmlUrl": "html/11. IPA7_PjBL_Kalor_dan_Perpindahannya.html",
+    "epubUrl": "epub/11. IPA7_PjBL_Kalor_dan_Perpindahannya.epub"
   }
 ]
