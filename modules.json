@@ -202,5 +202,22 @@
     ],
     "htmlUrl": "html/12. IPA7_PjBL_Pemuaian.html",
     "epubUrl": "epub/12. IPA7_PjBL_Pemuaian.epub"
+  },
+  {
+    "id": "ipa7-bab3-pemanfaatan-kalor",
+    "title": "Pemanfaatan Energi Kalor",
+    "chapter": "Bab 3 • Pengayaan",
+    "project": "Kompor Tenaga Surya Mini (Solar Box Cooker) & Tabel Uji Kenaikan Suhu",
+    "desc": "Menerapkan konsep kalor pada teknologi ramah lingkungan: pengeringan alami, pemanas air surya, PLTP panas bumi Indonesia, warna hitam kusam penyerap radiasi, serta proyek PjBL 6 sintaks berdasarkan Buku IPA Kelas VII Edisi Revisi 2023.",
+    "status": "Aktif",
+    "color": "emerald",
+    "features": [
+      "Simulasi",
+      "Audio",
+      "Komik",
+      "Kuis"
+    ],
+    "htmlUrl": "html/13. IPA7_PjBL_Pemanfaatan_Energi_Kalor.html",
+    "epubUrl": "epub/13. IPA7_PjBL_Pemanfaatan_Energi_Kalor.epub"
   }
 ]
