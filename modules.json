@@ -185,5 +185,22 @@
     ],
     "htmlUrl": "html/11. IPA7_PjBL_Kalor_dan_Perpindahannya.html",
     "epubUrl": "epub/11. IPA7_PjBL_Kalor_dan_Perpindahannya.epub"
+  },
+  {
+    "id": "ipa7-bab3-sub-c",
+    "title": "Pemuaian",
+    "chapter": "Bab 3 • Subbab C",
+    "project": "Mini-Demo Balon & Botol (Pemuaian Gas) & Poster Rekayasa Celah Muai",
+    "desc": "Menguasai pemuaian zat padat, cair, dan gas, rumus muai panjang (ΔL = L₀ × α × ΔT), celah rel kereta api, keping bimetal setrika listrik, serta proyek PjBL 6 sintaks berdasarkan Buku IPA Kelas VII Edisi Revisi 2023.",
+    "status": "Aktif",
+    "color": "orange",
+    "features": [
+      "Simulasi",
+      "Audio",
+      "Komik",
+      "Kuis"
+    ],
+    "htmlUrl": "html/12. IPA7_PjBL_Pemuaian.html",
+    "epubUrl": "epub/12. IPA7_PjBL_Pemuaian.epub"
   }
 ]
