@@ -389,5 +389,22 @@
     ],
     "htmlUrl": "html/23. IPA7_PjBL_Sistem_Tata_Surya.html",
     "epubUrl": "epub/23. IPA7_PjBL_Sistem_Tata_Surya.epub"
+  },
+  {
+    "id": "ipa7-bab7-sub-b",
+    "title": "Pengaruh Pergerakan Bumi & Benda Langit Lainnya",
+    "chapter": "Bab 7 • Subbab B",
+    "project": "Model Peraga Rotasi–Revolusi Bumi & Kalender Fase Bulan",
+    "desc": "Membahas rotasi Bumi (24 jam), revolusi Bumi (365¼ hari) dengan kemiringan sumbu 23,5°, zona waktu WIB/WITA/WIT, 8 fase Bulan, gerhana Matahari dan Bulan, pasang surut air laut (purnama vs perbani), serta proyek PjBL 6 sintaks berdasarkan Buku IPA Kelas VII Edisi Revisi 2023.",
+    "status": "Aktif",
+    "color": "orange",
+    "features": [
+      "Simulasi",
+      "Audio",
+      "Komik",
+      "Kuis"
+    ],
+    "htmlUrl": "html/24. IPA7_PjBL_Pergerakan_Bumi_dan_Benda_Langit.html",
+    "epubUrl": "epub/24. IPA7_PjBL_Pergerakan_Bumi_dan_Benda_Langit.epub"
   }
 ]
