@@ -236,5 +236,22 @@
     ],
     "htmlUrl": "html/14. IPA7_PjBL_Gerak_Benda.html",
     "epubUrl": "epub/14. IPA7_PjBL_Gerak_Benda.epub"
+  },
+  {
+    "id": "ipa7-bab4-sub-b",
+    "title": "Gaya",
+    "chapter": "Bab 4 • Subbab B",
+    "project": "Mobil Roket Balon (Hukum III Newton) & Lembar Uji Jarak Luncur",
+    "desc": "Menguasai jenis gaya sentuh vs tak sentuh, resultan gaya segaris, Hukum I (inersia), II (F = m × a), dan III Newton (aksi–reaksi), simulasi bandul, serta proyek PjBL 6 sintaks berdasarkan Buku IPA Kelas VII Edisi Revisi 2023.",
+    "status": "Aktif",
+    "color": "purple",
+    "features": [
+      "Simulasi",
+      "Audio",
+      "Komik",
+      "Kuis"
+    ],
+    "htmlUrl": "html/15. IPA7_PjBL_Gaya.html",
+    "epubUrl": "epub/15. IPA7_PjBL_Gaya.epub"
   }
 ]
