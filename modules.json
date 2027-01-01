@@ -219,5 +219,22 @@
     ],
     "htmlUrl": "html/13. IPA7_PjBL_Pemanfaatan_Energi_Kalor.html",
     "epubUrl": "epub/13. IPA7_PjBL_Pemanfaatan_Energi_Kalor.epub"
+  },
+  {
+    "id": "ipa7-bab4-sub-a",
+    "title": "Gerak Benda",
+    "chapter": "Bab 4 • Subbab A",
+    "project": "Lembar Data Eksperimen Uji Kelajuan Mobil Mainan & Poster Grafik s–t",
+    "desc": "Menguasai gerak relatif & titik acuan, jarak vs perpindahan, rumus kelajuan (v = s/t), GLB vs GLBB, grafik s–t, simulasi bandul, serta proyek PjBL 6 sintaks berdasarkan Buku IPA Kelas VII Edisi Revisi 2023.",
+    "status": "Aktif",
+    "color": "blue",
+    "features": [
+      "Simulasi",
+      "Audio",
+      "Komik",
+      "Kuis"
+    ],
+    "htmlUrl": "html/14. IPA7_PjBL_Gerak_Benda.html",
+    "epubUrl": "epub/14. IPA7_PjBL_Gerak_Benda.epub"
   }
 ]
