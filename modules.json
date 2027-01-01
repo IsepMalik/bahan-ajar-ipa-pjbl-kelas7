@@ -406,5 +406,22 @@
     ],
     "htmlUrl": "html/24. IPA7_PjBL_Pergerakan_Bumi_dan_Benda_Langit.html",
     "epubUrl": "epub/24. IPA7_PjBL_Pergerakan_Bumi_dan_Benda_Langit.epub"
+  },
+  {
+    "id": "ipa7-bab7-sub-c",
+    "title": "Perubahan Iklim Bumi yang Dipengaruhi Benda Langit Lainnya",
+    "chapter": "Bab 7 • Subbab C",
+    "project": "Infografis Ilmiah & Mini-Kampanye 'Iklim Kosmik vs Aktivitas Manusia'",
+    "desc": "Membahas siklus bintik Matahari (11 tahun), Siklus Milankovitch (eksentrisitas, oblikuitas, presesi), tumbukan asteroid purba (impact winter), magnetosfer, perbandingan skala waktu alami vs pemanasan global manusia, serta proyek PjBL 6 sintaks berdasarkan Buku IPA Kelas VII Edisi Revisi 2023.",
+    "status": "Aktif",
+    "color": "emerald",
+    "features": [
+      "Simulasi",
+      "Audio",
+      "Komik",
+      "Kuis"
+    ],
+    "htmlUrl": "html/25. IPA7_PjBL_Perubahan_Iklim_Benda_Langit.html",
+    "epubUrl": "epub/25. IPA7_PjBL_Perubahan_Iklim_Benda_Langit.epub"
   }
 ]
