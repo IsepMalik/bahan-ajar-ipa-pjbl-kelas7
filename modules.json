@@ -287,5 +287,22 @@
     ],
     "htmlUrl": "html/17. IPA7_PjBL_Mengapa_Makhluk_Hidup_Dikelompokkan.html",
     "epubUrl": "epub/17. IPA7_PjBL_Mengapa_Makhluk_Hidup_Dikelompokkan.epub"
+  },
+  {
+    "id": "ipa7-bab5-sub-c",
+    "title": "Makhluk Hidup Beraneka Ragam",
+    "chapter": "Bab 5 • Subbab C",
+    "project": "Kartu Ensiklopedia Mini 5 Kingdom Kehidupan",
+    "desc": "Menguasai sistem klasifikasi 5 kingdom (Monera, Protista, Fungi, Plantae, Animalia), sel prokariotik vs eukariotik, matriks ciri utama, simulasi struktur sel, serta proyek PjBL 6 sintaks berdasarkan Buku IPA Kelas VII Edisi Revisi 2023.",
+    "status": "Aktif",
+    "color": "blue",
+    "features": [
+      "Simulasi",
+      "Audio",
+      "Komik",
+      "Kuis"
+    ],
+    "htmlUrl": "html/18. IPA7_PjBL_Makhluk_Hidup_Beraneka_Ragam.html",
+    "epubUrl": "epub/18. IPA7_PjBL_Makhluk_Hidup_Beraneka_Ragam.epub"
   }
 ]
