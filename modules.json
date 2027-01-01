@@ -321,5 +321,22 @@
     ],
     "htmlUrl": "html/19. IPA7_PjBL_Pengaruh_Lingkungan_terhadap_Organisme.html",
     "epubUrl": "epub/19. IPA7_PjBL_Pengaruh_Lingkungan_terhadap_Organisme.epub"
+  },
+  {
+    "id": "ipa7-bab6-sub-b",
+    "title": "Interaksi Komponen Ekosistem",
+    "chapter": "Bab 6 • Subbab B",
+    "project": "Poster Jaring-Jaring Makanan & Piramida Energi (Aturan 10%)",
+    "desc": "Mempelajari rantai dan jaring-jaring makanan, piramida energi aturan 10%, simbiosis (mutualisme, komensalisme, parasitisme), predasi, kompetisi, serta proyek PjBL 6 sintaks berdasarkan Buku IPA Kelas VII Edisi Revisi 2023.",
+    "status": "Aktif",
+    "color": "orange",
+    "features": [
+      "Simulasi",
+      "Audio",
+      "Komik",
+      "Kuis"
+    ],
+    "htmlUrl": "html/20. IPA7_PjBL_Interaksi_Komponen_Ekosistem.html",
+    "epubUrl": "epub/20. IPA7_PjBL_Interaksi_Komponen_Ekosistem.epub"
   }
 ]
