@@ -355,5 +355,22 @@
     ],
     "htmlUrl": "html/21. IPA7_PjBL_Pengaruh_Manusia_terhadap_Ekosistem.html",
     "epubUrl": "epub/21. IPA7_PjBL_Pengaruh_Manusia_terhadap_Ekosistem.epub"
+  },
+  {
+    "id": "ipa7-bab6-sub-d",
+    "title": "Konservasi Keanekaragaman Hayati",
+    "chapter": "Bab 6 • Subbab D",
+    "project": "Poster Kampanye Konservasi Spesies Endemik Indonesia",
+    "desc": "Mempelajari spesies endemik Indonesia di 3 zona (Asiatis, Peralihan, Australis; Garis Wallace & Weber), 3 pilar manfaat konservasi (ekologi, ekonomi, ilmu/budaya), serta proyek PjBL 6 sintaks berdasarkan Buku IPA Kelas VII Edisi Revisi 2023.",
+    "status": "Aktif",
+    "color": "blue",
+    "features": [
+      "Simulasi",
+      "Audio",
+      "Komik",
+      "Kuis"
+    ],
+    "htmlUrl": "html/22. IPA7_PjBL_Konservasi_Keanekaragaman_Hayati.html",
+    "epubUrl": "epub/22. IPA7_PjBL_Konservasi_Keanekaragaman_Hayati.epub"
   }
 ]
