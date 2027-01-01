@@ -270,5 +270,22 @@
     ],
     "htmlUrl": "html/16. IPA7_PjBL_Makhluk_Hidup_atau_Benda_Mati.html",
     "epubUrl": "epub/16. IPA7_PjBL_Makhluk_Hidup_atau_Benda_Mati.epub"
+  },
+  {
+    "id": "ipa7-bab5-sub-b",
+    "title": "Mengapa Makhluk Hidup Dikelompokkan?",
+    "chapter": "Bab 5 • Subbab B",
+    "project": "Poster Kunci Dikotomi & Pohon Klasifikasi Sederhana (8 Spesies)",
+    "desc": "Mempelajari tujuan klasifikasi, 7 tingkatan takson, kunci dikotomi/determinasi, aturan binomial nomenklatur Carolus Linnaeus, simulasi pengelompokan, serta proyek PjBL 6 sintaks berdasarkan Buku IPA Kelas VII Edisi Revisi 2023.",
+    "status": "Aktif",
+    "color": "emerald",
+    "features": [
+      "Simulasi",
+      "Audio",
+      "Komik",
+      "Kuis"
+    ],
+    "htmlUrl": "html/17. IPA7_PjBL_Mengapa_Makhluk_Hidup_Dikelompokkan.html",
+    "epubUrl": "epub/17. IPA7_PjBL_Mengapa_Makhluk_Hidup_Dikelompokkan.epub"
   }
 ]
