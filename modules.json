@@ -134,5 +134,22 @@
     ],
     "htmlUrl": "html/8. IPA7_PjBL_Perubahan_Fisika_dan_Kimia.html",
     "epubUrl": "epub/8. IPA7_PjBL_Perubahan_Fisika_dan_Kimia.epub"
+  },
+  {
+    "id": "ipa7-bab2-sub-d",
+    "title": "Kerapatan Zat",
+    "chapter": "Bab 2 • Subbab D",
+    "project": "Menara Cairan Pelangi (min. 3 lapisan) & Kartu Uji Massa Jenis",
+    "desc": "Menguasai konsep massa jenis (ρ = m/V), konversi satuan g/cm³ ke kg/m³, syarat mengapung/melayang/tenggelam, cara kerja kapal selam, serta proyek PjBL 6 sintaks berdasarkan Buku IPA Kelas VII Edisi Revisi 2023.",
+    "status": "Aktif",
+    "color": "emerald",
+    "features": [
+      "Simulasi",
+      "Audio",
+      "Komik",
+      "Kuis"
+    ],
+    "htmlUrl": "html/9. IPA7_PjBL_Kerapatan_Zat.html",
+    "epubUrl": "epub/9. IPA7_PjBL_Kerapatan_Zat.epub"
   }
 ]
