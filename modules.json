@@ -372,5 +372,22 @@
     ],
     "htmlUrl": "html/22. IPA7_PjBL_Konservasi_Keanekaragaman_Hayati.html",
     "epubUrl": "epub/22. IPA7_PjBL_Konservasi_Keanekaragaman_Hayati.epub"
+  },
+  {
+    "id": "ipa7-bab7-sub-a",
+    "title": "Sistem Tata Surya",
+    "chapter": "Bab 7 • Subbab A",
+    "project": "Model Skala Lintasan Planet (SA) & Kartu Fakta Tata Surya",
+    "desc": "Menjelajahi 8 planet Tata Surya, planet dalam (terestrial) vs planet luar (gas & es), Sabuk Asteroid, Satuan Astronomi (SA), alasan Venus terpanas, serta proyek PjBL 6 sintaks berdasarkan Buku IPA Kelas VII Edisi Revisi 2023.",
+    "status": "Aktif",
+    "color": "purple",
+    "features": [
+      "Simulasi",
+      "Audio",
+      "Komik",
+      "Kuis"
+    ],
+    "htmlUrl": "html/23. IPA7_PjBL_Sistem_Tata_Surya.html",
+    "epubUrl": "epub/23. IPA7_PjBL_Sistem_Tata_Surya.epub"
   }
 ]
