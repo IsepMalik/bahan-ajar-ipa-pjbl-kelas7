@@ -304,5 +304,22 @@
     ],
     "htmlUrl": "html/18. IPA7_PjBL_Makhluk_Hidup_Beraneka_Ragam.html",
     "epubUrl": "epub/18. IPA7_PjBL_Makhluk_Hidup_Beraneka_Ragam.epub"
+  },
+  {
+    "id": "ipa7-bab6-sub-a",
+    "title": "Pengaruh Lingkungan terhadap Organisme",
+    "chapter": "Bab 6 • Subbab A",
+    "project": "Mini-Terrarium Pengamatan Ekosistem & Jurnal Faktor Biotik–Abiotik (7 Hari)",
+    "desc": "Mempelajari komponen biotik vs abiotik, interaksi lingkungan, fenomena etiolasi akibat cahaya, simulasi sistem tumbuhan, serta proyek PjBL 6 sintaks berdasarkan Buku IPA Kelas VII Edisi Revisi 2023.",
+    "status": "Aktif",
+    "color": "purple",
+    "features": [
+      "Simulasi",
+      "Audio",
+      "Komik",
+      "Kuis"
+    ],
+    "htmlUrl": "html/19. IPA7_PjBL_Pengaruh_Lingkungan_terhadap_Organisme.html",
+    "epubUrl": "epub/19. IPA7_PjBL_Pengaruh_Lingkungan_terhadap_Organisme.epub"
   }
 ]
